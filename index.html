@@ -1,0 +1,108 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Eletrônicos</title>
+    <!-- Link para CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Futura integração com PayPal SDK -->
+    <!-- <script src="https://www.paypal.com/sdk/js?client-id=SEU_CLIENT_ID"></script> -->
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Eletrônicos Online</h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Produtos</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Contato</a></li>
+                    <li><a href="#" class="cart">Carrinho (0)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner principal -->
+    <section class="hero">
+        <div class="container">
+            <h2>Os melhores eletrônicos com entrega rápida</h2>
+            <p>Compre com segurança e aproveite nossas ofertas exclusivas</p>
+            <a href="#produtos" class="btn">Ver Produtos</a>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <h2>Produtos em Destaque</h2>
+            <div class="grid-produtos">
+                <!-- Produto 1 -->
+                <div class="produto-card">
+                    <img src="./assets/smatfone.webp" alt="Smartphone XYZ">
+                    <h3>Smartphone Motorola Moto g05 - 128GB 12GB</h3>
+                    <p class="preco">R$566,08</p>
+                    <a href="https://www.mercadolivre.com.br/smartphone-motorola-moto-g05-128gb-12gb-4gb-ram-8gb-ram-boost-e-camera-50mp-com-ai-bateria-de-5200-mah-tela-67-com-superbrilho-cinza/p/MLB45206351?pdp_filters=item_id%3AMLB3943343989&from=gshop&matt_tool=28998204&matt_word=&matt_source=bing&matt_campaign=MLB_ML_BING_AO_CE-SMARTPHONES-ALL_X_PLA_ALLB_TXS_ALL&matt_campaign_id=638649934&matt_ad_group=SMARTPHONES&matt_match_type=e&matt_network=o&matt_device=c&matt_keyword=default&msclkid=4f4b97cf66c71534f24fff058ac7df2b&utm_source=bing&utm_medium=cpc&utm_campaign=MLB_ML_BING_AO_CE-SMARTPHONES-ALL_X_PLA_ALLB_TXS_ALL&utm_term=4581252658075437&utm_content=SMARTPHONES" target="_blank" class="btn mercado-livre">Comprar no Mercado Livre</a>
+                </div>
+                <!-- Produto 2 -->
+               <!-- Produto 2 -->
+<div class="produto-card">
+    <img src="./assets/D_Q_NP_2X_913172-MLB92300886951_092025-R-fone-de-ouvido-esportivo-tws-sp66-sem-fio-duplo-bluetooth.webp" alt="Fone Bluetooth ABC">
+    <h3>Fone De Ouvido Esportivo Tws Sp66 Sem Fio Duplo Bluetooth ABC</h3>
+    <p class="preco">R$ 72,95</p>
+    <!-- Link externo como botão -->
+    <a href="https://produto.mercadolivre.com.br/MLB-5329488116-fone-de-ouvido-esportivo-tws-sp66-sem-fio-duplo-bluetooth-_JM?searchVariation=183210798450#is_advertising=true&searchVariation=183210798450&backend_model=search-backend&position=7&search_layout=stack&type=pad&tracking_id=f1de172f-3a32-4897-a9e9-1e745d211881&ad_domain=VQCATCORE_LST&ad_position=7&ad_click_id=N2RkNmI3YzMtYjQ3Ni00YjJmLWE4ODgtNjhjMjNmN2E0ZjYy" target="_blank" class="btn mercado-livre">Comprar no Mercado Livre</a>
+</div>
+
+<!-- Produto 3 -->
+<div class="produto-card">
+    <img src="./assets/p3.webp" alt="Notebook 123">
+    <h3>Notebook Positivo Vision R15 Lumina Bar, AMD Ryzen 5 8GB 256GB, Tela 15 polegadas Full HD Antirreflexo, Linux - Preto</h3>
+    <p class="preco">R$ 2.429,10</p>
+    <!-- Link externo como botão -->
+    <a href="https://www.mercadolivre.com.br/notebook-positivo-vision-r15-lumina-bar-amd-ryzen-5-8gb-256gb-tela-15-polegadas-full-hd-antirreflexo-linux-preto/p/MLB43281003?pdp_filters=item_id:MLB4106593741#is_advertising=true&searchVariation=MLB43281003&backend_model=search-backend&position=1&search_layout=grid&type=pad&tracking_id=7c95d7ef-cb5d-400d-99bc-de710df743d5&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=NGNiNGIyM2ItNjU2My00OGQ4LWI2NmYtNzUzZGE3ZTVmMDM4" target="_blank" class="btn mercado-livre">Comprar no Mercado Livre</a>
+</div>
+
+                <!-- Você pode duplicar este card para mais produtos -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações -->
+    <section class="avaliacoes">
+        <div class="container">
+            <h2>Avaliações dos Clientes</h2>
+            <div class="review">
+                <p><strong>João:</strong> Produto excelente, entrega rápida!</p>
+            </div>
+            <div class="review">
+                <p><strong>Maria:</strong> Atendimento ótimo e confiável.</p>
+            </div>
+            <!-- Futuro painel admin permitirá adicionar/remover reviews -->
+        </div>
+    </section>
+
+    <!-- Programa de Fidelidade -->
+    <section class="fidelidade">
+        <div class="container">
+            <h2>Programa de Fidelidade</h2>
+            <p>Ganhe pontos a cada compra e troque por descontos!</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Eletrônicos Online. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Futura integração com chat ao vivo -->
+    <!-- <script src="chat.js"></script> -->
+</body>
+</html>
